@@ -1,0 +1,2 @@
+nes|Mon jeu homebrew|nes/mon_jeu.zip
+gba|Autre jeu|gba/autre_jeu.zip
